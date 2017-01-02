@@ -1,9 +1,9 @@
 This page describes how to configure the GitHubBuddy extension to convert text to hyperlink. More specifically convert Issue to the link to an external system such as TFS, JIRA, Trac. Of course you could possibly use it to do something else as well.
 
 Let's say we want to convert `JIRA-178` in the pull request title/commit title to a hyperlink to `https://JIRAServer/browser/JIRA-178`. We can use the following rule to achieve it where the 
- - `from` is the text (JavaScript's regex is supported) to be converted.
+ - `from` is the text (JavaScript's regex is supported) to be converted. Please bear in mind that the `\` needs to be escaped
  - `to`   is the hyperlink target
- - `displayAs` is the new text to display.
+ - `displayAs` is the new text to display
 
 ```json
 [
