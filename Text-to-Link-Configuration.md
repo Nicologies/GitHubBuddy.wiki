@@ -9,7 +9,7 @@ Let's say we want to convert `JIRA-178` in the pull request title/commit title t
 [
   {
     "from": "/JIRA-(\\d*)/gim",
-    "to": "https://JIRAServer/browser/JIRA-$1]",
+    "to": "https://JIRAServer/browser/JIRA-$1",
     "displayAs": "JIRA-$1"
   }
 ]
@@ -21,12 +21,12 @@ You can add as many rules as you want by separating them with comma e.g.
 [
   {
     "from": "/JIRA-(\\d*)/gim",
-    "to": "https://JIRAServer/browser/JIRA-$1]",
+    "to": "https://JIRAServer/browser/JIRA-$1",
     "displayAs": "JIRA-$1"
   },
   {
     "from": "/PBI-(\\d*)/gim",
-    "to": "https://TFSServer/xxx?id=$1]",
+    "to": "https://TFSServer/xxx?id=$1",
     "displayAs": "PBI-$1"
   }
 ]
