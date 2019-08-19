@@ -8,9 +8,9 @@ Let's say we want to convert `JIRA-178` in the pull request title/commit title t
 ```json
 [
   {
-    "from": "JIRA-(\\d*)",
-    "to": "https://JIRAServer/browser/JIRA-$1",
-    "displayAs": "JIRA-$1"
+    "from": "\\b([A-Z]{2,3})-(\\d+)\\b",
+    "to": "https://JIRAServer/browser/$1-$2",
+    "displayAs": "$1-$2"
   }
 ]
 ```
@@ -20,12 +20,12 @@ You can add as many rules as you want by separating them with comma e.g.
 ```json
 [
   {
-    "from": "JIRA-(\\d*)",
+    "from": "JIRA-(\\d+)",
     "to": "https://JIRAServer/browser/JIRA-$1",
-    "displayAs": "JIRA-$1"
+    "displayAs": "JIRA-$1 "
   },
   {
-    "from": "PBI-(\\d*)",
+    "from": "PBI-(\\d+)",
     "to": "https://TFSServer/xxx?id=$1",
     "displayAs": "PBI-$1"
   }
